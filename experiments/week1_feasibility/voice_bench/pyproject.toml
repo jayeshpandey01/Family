@@ -1,0 +1,21 @@
+[project]
+name = "week1-voice-bench"
+version = "0.1.0"
+description = "Week-1 IndicF5 & Chatterbox TTS + Lip-Sync Feasibility Benchmark"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.5.0",
+    "torchaudio>=2.5.0",
+    "huggingface-hub>=0.27.0",
+    "onnxruntime>=1.20.0",
+    "soundfile>=0.13.0",
+    "numpy>=1.26.0,<2.0.0",
+    "psutil>=6.1.0",
+    "pip-licenses>=5.0.0",
+]
+
+[project.optional-dependencies]
+full = [
+    "chatterbox-tts>=0.1.0",
+    "transformers>=4.46.0",
+]

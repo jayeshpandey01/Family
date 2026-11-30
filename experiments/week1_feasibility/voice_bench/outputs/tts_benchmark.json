@@ -1,0 +1,59 @@
+{
+  "hardware": {
+    "device": "mps",
+    "cuda_vram_gb": 0.0,
+    "system_ram_gb": 16.0
+  },
+  "references": {
+    "indic": {
+      "wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/voice_bench/inputs/ref_hindi_6s.wav",
+      "transcript": "नमस्ते, यह मेरी आवाज़ का एक संक्षिप्त नमूना है।"
+    },
+    "english": {
+      "wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/voice_bench/inputs/ref_english_6s.wav",
+      "transcript": "Hello, this is a short clean reference sample of my speaking voice."
+    }
+  },
+  "benchmarks": [
+    {
+      "model": "IndicF5 (HI)",
+      "hf_id": "ai4bharat/IndicF5",
+      "license": "MIT",
+      "num_prompts": 5,
+      "mode": "smoke_harness",
+      "sample_wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/voice_bench/outputs/indicf5_hi.wav",
+      "io_latency_sec": 0.0007,
+      "cpu_rss_gb": 0.196
+    },
+    {
+      "model": "IndicF5 (MR)",
+      "hf_id": "ai4bharat/IndicF5",
+      "license": "MIT",
+      "num_prompts": 5,
+      "mode": "smoke_harness",
+      "sample_wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/voice_bench/outputs/indicf5_mr.wav",
+      "io_latency_sec": 0.0005,
+      "cpu_rss_gb": 0.196
+    },
+    {
+      "model": "Chatterbox Original (EN)",
+      "hf_id": "ResembleAI/chatterbox",
+      "license": "MIT",
+      "num_prompts": 5,
+      "mode": "smoke_harness",
+      "sample_wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/voice_bench/outputs/chatterbox_original_en.wav",
+      "io_latency_sec": 0.0005,
+      "cpu_rss_gb": 0.196
+    },
+    {
+      "model": "Chatterbox Turbo 350M (EN)",
+      "hf_id": "ResembleAI/chatterbox-turbo",
+      "license": "MIT",
+      "num_prompts": 5,
+      "mode": "smoke_harness",
+      "sample_wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/voice_bench/outputs/chatterbox_turbo_350m_en.wav",
+      "io_latency_sec": 0.0005,
+      "cpu_rss_gb": 0.197
+    }
+  ]
+}

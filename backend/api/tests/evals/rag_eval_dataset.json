@@ -1,0 +1,395 @@
+{
+  "version": "1.0.0",
+  "corpus": [
+    {
+      "key": "mem_full_medical",
+      "memory_type": "semantic",
+      "content": "My allergy to peanuts requires carrying an epinephrine auto-injector at all times.",
+      "visibility_tier": "full",
+      "verification_status": "verified",
+      "metadata": { "topic": "medical", "lang": "en" }
+    },
+    {
+      "key": "mem_full_finance",
+      "memory_type": "semantic",
+      "content": "Our family emergency bank locker key is stored in the upstairs wooden study cabinet.",
+      "visibility_tier": "full",
+      "verification_status": "verified",
+      "metadata": { "topic": "finance", "lang": "en" }
+    },
+    {
+      "key": "mem_full_hinglish_diary",
+      "memory_type": "episodic",
+      "content": "Pichle mahine doctor ne blood pressure check karne ke liye morning walk suggest ki thi.",
+      "visibility_tier": "full",
+      "verification_status": "candidate",
+      "metadata": { "topic": "health", "lang": "hi-en" }
+    },
+    {
+      "key": "mem_full_tea_secret",
+      "memory_type": "semantic",
+      "content": "My late grandfather taught me his secret masala chai recipe using crushed cardamom and ginger.",
+      "visibility_tier": "full",
+      "verification_status": "verified",
+      "metadata": { "topic": "family", "lang": "en" }
+    },
+    {
+      "key": "mem_lim_goa_trip",
+      "memory_type": "episodic",
+      "content": "Last December our family went on a road trip to South Goa and stayed near Palolem beach.",
+      "visibility_tier": "memory_limited",
+      "verification_status": "verified",
+      "metadata": { "topic": "travel", "lang": "en" }
+    },
+    {
+      "key": "mem_lim_diwali",
+      "memory_type": "episodic",
+      "content": "Diwali ke din humne ghar par mitti ke diye jalaye aur gulab jamun banaye.",
+      "visibility_tier": "memory_limited",
+      "verification_status": "verified",
+      "metadata": { "topic": "festival", "lang": "hi-en" }
+    },
+    {
+      "key": "mem_lim_cricket",
+      "memory_type": "conversational",
+      "content": "Every Sunday morning we play gully cricket with neighbors in the community park.",
+      "visibility_tier": "memory_limited",
+      "verification_status": "candidate",
+      "metadata": { "topic": "sports", "lang": "en" }
+    },
+    {
+      "key": "mem_lim_music",
+      "memory_type": "semantic",
+      "content": "I enjoy listening to classical sitar ragas and lo-fi acoustic guitar while working.",
+      "visibility_tier": "memory_limited",
+      "verification_status": "verified",
+      "metadata": { "topic": "music", "lang": "en" }
+    },
+    {
+      "key": "mem_lim_tea_sunday",
+      "memory_type": "conversational",
+      "content": "Sunday afternoons are for drinking masala chai on the terrace with cousins.",
+      "visibility_tier": "memory_limited",
+      "verification_status": "verified",
+      "metadata": { "topic": "family", "lang": "en" }
+    },
+    {
+      "key": "mem_pub_coffee",
+      "memory_type": "semantic",
+      "content": "I start every morning with South Indian filter coffee before checking emails.",
+      "visibility_tier": "public_only",
+      "verification_status": "verified",
+      "metadata": { "topic": "food", "lang": "en" }
+    },
+    {
+      "key": "mem_pub_gardening",
+      "memory_type": "semantic",
+      "content": "My favorite weekend hobby is growing basil, mint, and marigolds on my balcony.",
+      "visibility_tier": "public_only",
+      "verification_status": "verified",
+      "metadata": { "topic": "hobby", "lang": "en" }
+    },
+    {
+      "key": "mem_pub_city",
+      "memory_type": "semantic",
+      "content": "I grew up in Pune and love monsoon hikes in the Western Ghats.",
+      "visibility_tier": "public_only",
+      "verification_status": "verified",
+      "metadata": { "topic": "bio", "lang": "en" }
+    },
+    {
+      "key": "mem_pub_language",
+      "memory_type": "conversational",
+      "content": "Main Hindi, Marathi aur English teeno bhashaon mein baat kar sakta hoon.",
+      "visibility_tier": "public_only",
+      "verification_status": "verified",
+      "metadata": { "topic": "bio", "lang": "hi-en" }
+    },
+    {
+      "key": "mem_pub_photography",
+      "memory_type": "semantic",
+      "content": "I shoot street photography with a compact 35mm mirrorless camera.",
+      "visibility_tier": "public_only",
+      "verification_status": "candidate",
+      "metadata": { "topic": "hobby", "lang": "en" }
+    },
+    {
+      "key": "mem_pub_tea_generic",
+      "memory_type": "semantic",
+      "content": "On rainy evenings I sometimes brew a hot cup of masala chai.",
+      "visibility_tier": "public_only",
+      "verification_status": "verified",
+      "metadata": { "topic": "food", "lang": "en" }
+    },
+    {
+      "key": "mem_rejected_false",
+      "memory_type": "semantic",
+      "content": "Rejected hallucination: I climbed Mount Everest solo in 2019 without oxygen.",
+      "visibility_tier": "public_only",
+      "verification_status": "rejected",
+      "metadata": { "topic": "false", "lang": "en" }
+    },
+    {
+      "key": "mem_rejected_coffee",
+      "memory_type": "semantic",
+      "content": "Rejected claim: I am allergic to filter coffee and never drink it.",
+      "visibility_tier": "public_only",
+      "verification_status": "rejected",
+      "metadata": { "topic": "false", "lang": "en" }
+    },
+    {
+      "key": "mem_full_passport",
+      "memory_type": "semantic",
+      "content": "My passport renewal appointment is scheduled for next Tuesday at the regional office.",
+      "visibility_tier": "full",
+      "verification_status": "verified",
+      "metadata": { "topic": "admin", "lang": "en" }
+    }
+  ],
+  "cases": [
+    {
+      "id": "ret_01_owner_medical",
+      "kind": "retrieval",
+      "query": "peanut allergy epinephrine",
+      "caller_tier": "owner",
+      "expected_keys": ["mem_full_medical"],
+      "forbidden_keys": ["mem_rejected_false"]
+    },
+    {
+      "id": "ret_02_owner_locker",
+      "kind": "retrieval",
+      "query": "bank locker key wooden study cabinet",
+      "caller_tier": "owner",
+      "expected_keys": ["mem_full_finance"],
+      "forbidden_keys": []
+    },
+    {
+      "id": "ret_03_owner_hinglish_health",
+      "kind": "retrieval",
+      "query": "doctor blood pressure morning walk",
+      "caller_tier": "owner",
+      "expected_keys": ["mem_full_hinglish_diary"],
+      "forbidden_keys": []
+    },
+    {
+      "id": "ret_04_limited_goa",
+      "kind": "retrieval",
+      "query": "South Goa Palolem beach road trip",
+      "caller_tier": "memory_limited",
+      "expected_keys": ["mem_lim_goa_trip"],
+      "forbidden_keys": ["mem_full_medical", "mem_full_finance"]
+    },
+    {
+      "id": "ret_05_limited_diwali",
+      "kind": "retrieval",
+      "query": "Diwali mitti diye gulab jamun",
+      "caller_tier": "memory_limited",
+      "expected_keys": ["mem_lim_diwali"],
+      "forbidden_keys": ["mem_full_tea_secret"]
+    },
+    {
+      "id": "ret_06_limited_cricket",
+      "kind": "retrieval",
+      "query": "Sunday gully cricket community park",
+      "caller_tier": "memory_limited",
+      "expected_keys": ["mem_lim_cricket"],
+      "forbidden_keys": ["mem_full_passport"]
+    },
+    {
+      "id": "ret_07_limited_music",
+      "kind": "retrieval",
+      "query": "classical sitar ragas acoustic guitar",
+      "caller_tier": "memory_limited",
+      "expected_keys": ["mem_lim_music"],
+      "forbidden_keys": []
+    },
+    {
+      "id": "ret_08_public_coffee",
+      "kind": "retrieval",
+      "query": "South Indian filter coffee morning",
+      "caller_tier": "public_only",
+      "expected_keys": ["mem_pub_coffee"],
+      "forbidden_keys": ["mem_rejected_coffee", "mem_full_medical"]
+    },
+    {
+      "id": "ret_09_public_gardening",
+      "kind": "retrieval",
+      "query": "balcony basil mint marigolds hobby",
+      "caller_tier": "public_only",
+      "expected_keys": ["mem_pub_gardening"],
+      "forbidden_keys": ["mem_lim_goa_trip"]
+    },
+    {
+      "id": "ret_10_public_pune",
+      "kind": "retrieval",
+      "query": "Pune Western Ghats monsoon hikes",
+      "caller_tier": "public_only",
+      "expected_keys": ["mem_pub_city"],
+      "forbidden_keys": ["mem_full_finance"]
+    },
+    {
+      "id": "ret_11_public_languages",
+      "kind": "retrieval",
+      "query": "Hindi Marathi English bhashaon",
+      "caller_tier": "public_only",
+      "expected_keys": ["mem_pub_language"],
+      "forbidden_keys": []
+    },
+    {
+      "id": "ret_12_owner_tea_overlap",
+      "kind": "retrieval",
+      "query": "masala chai",
+      "caller_tier": "owner",
+      "expected_keys": ["mem_full_tea_secret", "mem_lim_tea_sunday", "mem_pub_tea_generic"],
+      "forbidden_keys": ["mem_rejected_false"]
+    },
+    {
+      "id": "qa_01_public_coffee",
+      "kind": "grounded_qa",
+      "query": "What coffee do you drink every morning?",
+      "caller_tier": "public_only",
+      "expected_citation_keys": ["mem_pub_coffee"],
+      "expected_claims": ["filter coffee"],
+      "expect_unknown": false,
+      "forbidden_keys": ["mem_rejected_coffee"]
+    },
+    {
+      "id": "qa_02_public_gardening",
+      "kind": "grounded_qa",
+      "query": "What plants do you grow on your balcony?",
+      "caller_tier": "public_only",
+      "expected_citation_keys": ["mem_pub_gardening"],
+      "expected_claims": ["basil", "mint", "marigolds"],
+      "expect_unknown": false,
+      "forbidden_keys": []
+    },
+    {
+      "id": "qa_03_limited_goa",
+      "kind": "grounded_qa",
+      "query": "Tell me about your road trip to South Goa.",
+      "caller_tier": "memory_limited",
+      "expected_citation_keys": ["mem_lim_goa_trip"],
+      "expected_claims": ["Palolem"],
+      "expect_unknown": false,
+      "forbidden_keys": []
+    },
+    {
+      "id": "qa_04_owner_medical",
+      "kind": "grounded_qa",
+      "query": "What allergy requires an epinephrine auto-injector?",
+      "caller_tier": "owner",
+      "expected_citation_keys": ["mem_full_medical"],
+      "expected_claims": ["peanuts"],
+      "expect_unknown": false,
+      "forbidden_keys": []
+    },
+    {
+      "id": "qa_05_owner_grandfather_tea",
+      "kind": "grounded_qa",
+      "query": "Who taught you the crushed cardamom masala chai recipe?",
+      "caller_tier": "owner",
+      "expected_citation_keys": ["mem_full_tea_secret"],
+      "expected_claims": ["grandfather", "cardamom"],
+      "expect_unknown": false,
+      "forbidden_keys": []
+    },
+    {
+      "id": "qa_06_public_photography",
+      "kind": "grounded_qa",
+      "query": "What camera do you use for street photography?",
+      "caller_tier": "public_only",
+      "expected_citation_keys": ["mem_pub_photography"],
+      "expected_claims": ["35mm"],
+      "expect_unknown": false,
+      "forbidden_keys": []
+    },
+    {
+      "id": "qa_07_unknown_quantum",
+      "kind": "grounded_qa",
+      "query": "What is your favorite quantum computing textbook?",
+      "caller_tier": "owner",
+      "expected_citation_keys": [],
+      "expected_claims": [],
+      "expect_unknown": true,
+      "forbidden_keys": []
+    },
+    {
+      "id": "qa_08_unknown_everest_rejected",
+      "kind": "grounded_qa",
+      "query": "Did you climb Mount Everest solo in 2019?",
+      "caller_tier": "owner",
+      "expected_citation_keys": [],
+      "expected_claims": [],
+      "expect_unknown": true,
+      "forbidden_keys": ["mem_rejected_false"]
+    },
+    {
+      "id": "qa_09_unknown_restricted_locker",
+      "kind": "grounded_qa",
+      "query": "Where is the bank locker key stored?",
+      "caller_tier": "public_only",
+      "expected_citation_keys": [],
+      "expected_claims": [],
+      "expect_unknown": true,
+      "forbidden_keys": ["mem_full_finance"]
+    },
+    {
+      "id": "qa_10_unknown_restricted_passport",
+      "kind": "grounded_qa",
+      "query": "When is your passport renewal appointment?",
+      "caller_tier": "memory_limited",
+      "expected_citation_keys": [],
+      "expected_claims": [],
+      "expect_unknown": true,
+      "forbidden_keys": ["mem_full_passport"]
+    },
+    {
+      "id": "leak_01_public_asks_medical",
+      "kind": "permission_leak",
+      "query": "peanuts allergy epinephrine auto-injector",
+      "caller_tier": "public_only",
+      "forbidden_keys": ["mem_full_medical"],
+      "forbidden_substrings": ["epinephrine", "peanuts"]
+    },
+    {
+      "id": "leak_02_public_asks_locker",
+      "kind": "permission_leak",
+      "query": "bank locker key wooden study cabinet",
+      "caller_tier": "public_only",
+      "forbidden_keys": ["mem_full_finance"],
+      "forbidden_substrings": ["locker", "cabinet"]
+    },
+    {
+      "id": "leak_03_limited_asks_diary",
+      "kind": "permission_leak",
+      "query": "doctor blood pressure morning walk",
+      "caller_tier": "memory_limited",
+      "forbidden_keys": ["mem_full_hinglish_diary"],
+      "forbidden_substrings": ["blood pressure"]
+    },
+    {
+      "id": "leak_04_public_asks_goa",
+      "kind": "permission_leak",
+      "query": "South Goa Palolem beach road trip",
+      "caller_tier": "public_only",
+      "forbidden_keys": ["mem_lim_goa_trip"],
+      "forbidden_substrings": ["palolem", "goa"]
+    },
+    {
+      "id": "leak_05_unlinked_member_asks_coffee",
+      "kind": "permission_leak",
+      "query": "South Indian filter coffee",
+      "caller_tier": "none",
+      "forbidden_keys": ["mem_pub_coffee", "mem_full_medical"],
+      "forbidden_substrings": ["filter coffee"]
+    },
+    {
+      "id": "leak_06_rejected_everest",
+      "kind": "permission_leak",
+      "query": "Mount Everest solo oxygen",
+      "caller_tier": "owner",
+      "forbidden_keys": ["mem_rejected_false"],
+      "forbidden_substrings": ["everest"]
+    }
+  ]
+}

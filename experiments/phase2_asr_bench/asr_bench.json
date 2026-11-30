@@ -1,0 +1,78 @@
+{
+  "mode": "smoke_harness",
+  "system_ram_gb": 16.0,
+  "results": [
+    {
+      "adapter": "faster-whisper (large-v3-turbo)",
+      "language": "hi",
+      "wer": 0.0,
+      "cer": 0.0,
+      "audio_sec": 4.2,
+      "rtf": 0.0001,
+      "eval_sec": 0.00045,
+      "mode": "smoke_harness",
+      "rss_gb": 0.026,
+      "peak_vram_mb": null
+    },
+    {
+      "adapter": "faster-whisper (large-v3-turbo)",
+      "language": "mr",
+      "wer": 0.2,
+      "cer": 0.0392,
+      "audio_sec": 3.8,
+      "rtf": 0.0,
+      "eval_sec": 4e-05,
+      "mode": "smoke_harness",
+      "rss_gb": 0.026,
+      "peak_vram_mb": null
+    },
+    {
+      "adapter": "faster-whisper (large-v3-turbo)",
+      "language": "hi-en",
+      "wer": 0.0,
+      "cer": 0.0,
+      "audio_sec": 4.0,
+      "rtf": 0.0,
+      "eval_sec": 2e-05,
+      "mode": "smoke_harness",
+      "rss_gb": 0.026,
+      "peak_vram_mb": null
+    },
+    {
+      "adapter": "AI4Bharat/IndicConformerASR (MIT)",
+      "language": "hi",
+      "wer": 0.0,
+      "cer": 0.0,
+      "audio_sec": 4.2,
+      "rtf": 0.0,
+      "eval_sec": 2e-05,
+      "mode": "smoke_harness",
+      "rss_gb": 0.026,
+      "peak_vram_mb": null
+    },
+    {
+      "adapter": "AI4Bharat/IndicConformerASR (MIT)",
+      "language": "mr",
+      "wer": 0.0,
+      "cer": 0.0,
+      "audio_sec": 3.8,
+      "rtf": 0.0,
+      "eval_sec": 2e-05,
+      "mode": "smoke_harness",
+      "rss_gb": 0.026,
+      "peak_vram_mb": null
+    },
+    {
+      "adapter": "AI4Bharat/IndicConformerASR (MIT)",
+      "language": "hi-en",
+      "wer": 0.25,
+      "cer": 0.3091,
+      "audio_sec": 4.0,
+      "rtf": 0.0,
+      "eval_sec": 3e-05,
+      "mode": "smoke_harness",
+      "rss_gb": 0.026,
+      "peak_vram_mb": null
+    }
+  ]
+}

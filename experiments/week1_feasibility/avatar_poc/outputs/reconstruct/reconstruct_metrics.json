@@ -1,0 +1,17 @@
+{
+  "flame_model": "FLAME_2023_Open (CC-BY-4.0)",
+  "video_pipeline": "FlashAvatar (MIT) + gsplat (Apache-2.0)",
+  "photo_pipeline": "GAGAvatar (CC-BY-4.0)",
+  "cuda": {
+    "cuda_available": false,
+    "device": "torch not installed in avatar_poc"
+  },
+  "flashavatar_status": "BLOCKED_NO_CUDA_GPU",
+  "spz_benchmark": {
+    "num_gaussians": 25000,
+    "ply_bytes": 1400361,
+    "spz_bytes": 378353,
+    "compression_ratio": 3.7,
+    "compress_time_ms": 13.24
+  }
+}

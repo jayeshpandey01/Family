@@ -1,0 +1,17 @@
+{
+  "espeak_ng_hindi": {
+    "available": false,
+    "detail": "espeak-ng binary not installed on host (install via `brew install espeak-ng`)"
+  },
+  "wav2arkit_cpu_env": {
+    "onnxruntime_version": "1.32.0",
+    "providers": [
+      "CoreMLExecutionProvider",
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "target_model": "myned-ai/wav2arkit_cpu (Apache-2.0)",
+    "expected_arkit_blendshapes": 52,
+    "sample_audio_frames_30fps": 60
+  }
+}

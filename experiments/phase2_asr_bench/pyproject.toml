@@ -1,0 +1,17 @@
+[project]
+name = "phase2-asr-bench"
+version = "0.1.0"
+description = "IndicConformerASR vs faster-whisper WER/CER & RTF benchmark"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "jiwer>=3.0.0",
+    "psutil>=6.1.0",
+    "numpy>=1.26.0,<2.0.0",
+]
+
+[project.optional-dependencies]
+full = [
+    "faster-whisper>=1.1.0",
+    "torch>=2.5.0",
+    "transformers>=4.46.0",
+]

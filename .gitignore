@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Tauri / Rust
+frontend/src-tauri/target/
+
+# Capacitor native builds (generated later)
+frontend/ios/
+frontend/android/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp

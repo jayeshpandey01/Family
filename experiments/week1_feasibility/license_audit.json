@@ -1,0 +1,56 @@
+{
+  "overall_passed": true,
+  "python_environments": [
+    {
+      "env": "avatar_poc",
+      "package_count": 20,
+      "violations": [],
+      "passed": true
+    },
+    {
+      "env": "voice_bench",
+      "package_count": 30,
+      "violations": [],
+      "passed": true
+    }
+  ],
+  "node_environments": [
+    {
+      "env": "avatar_poc/web_viewer",
+      "package_count": 84,
+      "violations": [],
+      "passed": true
+    }
+  ],
+  "huggingface_models": {
+    "models": [
+      {
+        "model_id": "ai4bharat/IndicF5",
+        "expected": "mit",
+        "declared": "mit",
+        "violations": [],
+        "passed": true
+      },
+      {
+        "model_id": "ResembleAI/chatterbox",
+        "expected": "mit",
+        "declared": "mit",
+        "violations": [],
+        "passed": true
+      },
+      {
+        "model_id": "myned-ai/wav2arkit_cpu",
+        "expected": "apache-2.0",
+        "declared": "apache-2.0",
+        "violations": [],
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "static_guards": {
+    "flame": "FLAME 2023 Open (CC-BY-4.0) ONLY",
+    "face_detection": "MediaPipe (Apache-2.0) \u2014 InsightFace excluded",
+    "3dgs": "gsplat (Apache-2.0) / FlashAvatar (MIT) / Spark (MIT) / spz (MIT)"
+  }
+}

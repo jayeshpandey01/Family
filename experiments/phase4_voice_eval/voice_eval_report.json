@@ -1,0 +1,50 @@
+{
+  "results": [
+    {
+      "provider": "indicf5",
+      "license": "MIT",
+      "language": "hi",
+      "text": "नमस्ते, आज मौसम बहुत सुहावना है।",
+      "mode": "smoke",
+      "est_duration_sec": 1.92,
+      "harness_overhead_ms": 0.001
+    },
+    {
+      "provider": "indicf5",
+      "license": "MIT",
+      "language": "mr",
+      "text": "नमस्कार, आज हवामान खूप छान आहे.",
+      "mode": "smoke",
+      "est_duration_sec": 1.86,
+      "harness_overhead_ms": 0.0
+    },
+    {
+      "provider": "indic_parler_tts",
+      "license": "Apache-2.0",
+      "language": "hi",
+      "text": "कृपया धीरे और शांत स्वर में बोलें।",
+      "style_prompt": "calm, warm, moderate pace",
+      "mode": "smoke",
+      "est_duration_sec": 2.04,
+      "harness_overhead_ms": 0.0
+    },
+    {
+      "provider": "chatterbox",
+      "license": "MIT",
+      "language": "en",
+      "text": "Wait, you finished it before lunch? [laugh] That is awesome!",
+      "mode": "smoke",
+      "est_duration_sec": 3.6,
+      "harness_overhead_ms": 0.0
+    },
+    {
+      "provider": "chatterbox_turbo",
+      "license": "MIT",
+      "language": "en",
+      "text": "Let me check your calendar for tomorrow morning.",
+      "mode": "smoke",
+      "est_duration_sec": 2.88,
+      "harness_overhead_ms": 0.0
+    }
+  ]
+}

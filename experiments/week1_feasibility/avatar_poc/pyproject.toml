@@ -1,0 +1,18 @@
+[project]
+name = "week1-avatar-poc"
+version = "0.1.0"
+description = "Week-1 3D Avatar Feasibility & License Gate PoC (isolated from production)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "mediapipe>=0.10.20",
+    "opencv-python-headless>=4.10.0",
+    "numpy>=1.26.0,<2.0.0",
+    "pillow>=11.0.0",
+    "pip-licenses>=5.0.0",
+]
+
+[project.optional-dependencies]
+cuda = [
+    "torch>=2.5.0",
+    "gsplat>=1.4.0",
+]

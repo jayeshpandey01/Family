@@ -1,0 +1,19 @@
+{
+  "photo_resolution": "1024x1024",
+  "quality": {
+    "blur_laplacian_var": 135.66,
+    "mean_luminance": 194.89,
+    "lighting_ok": true
+  },
+  "mediapipe": {
+    "backend": "mediapipe-apache-2.0-tasks-face-landmarker",
+    "faces_detected": 1,
+    "landmarks_count": 478
+  },
+  "video_extraction": {
+    "audio_16k_wav": "/Users/jayesh/Documents/Family/experiments/week1_feasibility/avatar_poc/outputs/preprocessed/audio_16k.wav",
+    "audio_bytes": 160078,
+    "extracted_frames_5fps": 25
+  },
+  "preprocess_time_sec": 4.55
+}
